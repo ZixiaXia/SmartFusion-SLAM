@@ -2,7 +2,7 @@
 
 Official implementation of the paper:
 
-**SmartFusion-SLAM: Uncertainty-Guided Multi-Sensor Semantic SLAM in BEV Space**
+**SmartFusion-SLAM: From Passive Fusion to Temporal Uncertainty-Aware Sensor Adaptation in BEV SLAM**
 
 ---
 
@@ -21,18 +21,6 @@ The dataset will be released with:
 - LiDAR point clouds  
 - Radar sweeps  
 - BEV annotations  
-
----
-
-## 🔧 Code
-
-The full implementation of:
-- BEV perception  
-- Uncertainty estimation (EDL)  
-- Sensor selection (RL)  
-- BEV SLAM backend  
-
-will be released soon.
 
 ---
 
