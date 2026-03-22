@@ -1,6 +1,6 @@
 # SmartFusion-SLAM
 
-Official implementation of the paper:
+This repository hosts the dataset for the paper:
 
 **SmartFusion-SLAM: From Passive Fusion to Temporal Uncertainty-Aware Sensor Adaptation in BEV SLAM**
 
@@ -8,7 +8,7 @@ Official implementation of the paper:
 
 ## 🚧 Status
 
-Code and dataset are under preparation and will be publicly released before **March 31, 2026**.
+The dataset is under preparation and will be publicly released before **March 31, 2026**.
 
 ---
 
@@ -16,7 +16,7 @@ Code and dataset are under preparation and will be publicly released before **Ma
 
 We introduce **CaScenes**, a multi-sensor dataset for BEV segmentation and BEV SLAM.
 
-The dataset will be released with:
+The dataset will include:
 - Multi-view camera images  
 - LiDAR point clouds  
 - Radar sweeps  
